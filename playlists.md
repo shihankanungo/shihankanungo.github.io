@@ -118,10 +118,12 @@ Check out these playlists (in progress), with one song each from my favorite alb
 
 # Theme Playlists
 
-<details>
-  <summary style="list-style: none;"><b>Carolina Caroline</b></summary>
-  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/27M99HdUP3Pn6tGgqOp8bE?utm_source=generator&si=c7b2ecb0e12c4436" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-</details>
+### California 
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3EHanNEK9GluJftP300VJo?utm_source=generator&si=35c38796d6664678" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5mZnCPWFvBzFgGecDw9KaZ?utm_source=generator&si=f916c46385d243a9" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+
 
 
 # Soundtracks
