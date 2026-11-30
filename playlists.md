@@ -77,6 +77,9 @@ Check out these playlists (in progress), with one song each from my favorite alb
 
 
 # Genre playlists
+### Women of Indie Folk
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4goXosgifSuqoXVxCx3V2l?utm_source=generator&si=455880178ab6451a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
 ### Indie Guitar
 <details>
   <summary style="list-style: none;"><b>S Tier</b> <small> (6 playlists)</small></summary>
@@ -113,7 +116,12 @@ Check out these playlists (in progress), with one song each from my favorite alb
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6fBFSLRS6n2jXYh9vZ5zRL?utm_source=generator&si=3377b1d96a1a42d9" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
+# Theme Playlists
 
+<details>
+  <summary style="list-style: none;"><b>Carolina Caroline</b></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/27M99HdUP3Pn6tGgqOp8bE?utm_source=generator&si=c7b2ecb0e12c4436" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
 
 
 # Soundtracks
