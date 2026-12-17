@@ -28,6 +28,8 @@ title: Travel &amp;c.
 - **Cambridge, MA --- Aug 27--??**. MIT Freshman Orientation. Starting my undergraduate program at MIT, which will be my home for the next few years.
 - **Palo Alto, CA --- Nov 19--29**. Home for Thanksgiving break.
 - **San Francisco --- Nov 21**. *Mountain Goats: Closers*. The Fillmore, San Francisco, California, on Saturday, November 21, 2026. Had dinner at The Dancing Yak before the show. This set list from Mountain Goats [<a href="https://open.spotify.com/playlist/73QXVmQehb2qlVQFT1ho6T?si=2041c1ad3a6842eb">Spotify</a>]. Listened to [this playlist](https://open.spotify.com/playlist/73QXVmQehb2qlVQFT1ho6T?si=b47f7b49f8704b04) on the drive to and back.
+- **Palo Alto, CA --- Dec 16--Jan 29**. Home for the winter holidays.
+- **Santa Barbara, CA --- Dec 17**. Stopping by en route to San Diego road trip. 
 
 
 
