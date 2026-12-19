@@ -14,7 +14,7 @@ I love watching movies, both in theaters (marked by 🎥 below), as well as at h
 
 See [here](https://shihankanungo.github.io/wrapped-2025#movies) for the movies I watched in 2025.
 
-Below is a lovingly curated list of 49 movies I've watched *so far* this year&mdash;films I'd recommend to friends, strangers, time travelers, and probably even sworn enemies. If it’s listed here, it’s worth your time. If it’s marked with a 👍, it's a full-throated endorsement&mdash;like, stop-what-you're-doing-and-watch-it levels of enthusiasm. You're welcome in advance. Stay tuned for more!
+Below is a lovingly curated list of 50 movies I've watched *so far* this year&mdash;films I'd recommend to friends, strangers, time travelers, and probably even sworn enemies. If it’s listed here, it’s worth your time. If it’s marked with a 👍, it's a full-throated endorsement&mdash;like, stop-what-you're-doing-and-watch-it levels of enthusiasm. You're welcome in advance. Stay tuned for more!
 
 - The Godfather (1972 d. Francis Ford Coppola) 👍
 - The Godfather Part II (1974 d. Francis Ford Coppola) 👍
@@ -22,6 +22,7 @@ Below is a lovingly curated list of 49 movies I've watched *so far* this year&md
 - Pulp Fiction (1994 d. Quentin Tarantino)
 - To Live (Chinese: 活着; pinyin: Huózhe) (1994 d. Zhang Yimou) 👍
 - Braveheart (1995 d. Mel Gibson)
+- Seven (1995 d. David Fincher)
 - Fargo (1996 d. Joel Coen, Ethan Coen)
 - Titanic (1997 d. James Cameron) 👍
 - L.A. Confidential (1997 d. Curtis Hanson)
