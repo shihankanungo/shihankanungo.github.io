@@ -101,6 +101,12 @@ Here are the courses grouped by subject area, along with a short description of 
 </details></li>
 
 <li><details>
+  <summary style="list-style-type: none;"><b>18.112</b> <i>Functions of a Complex Variable</i>. Fall 2026. MIT (A) </summary>
+  <small>Cauchy formula, residue calculus, series and product developments, harmonic functions, conformal mappings</small><br>
+  <small>Textbook: Lars V. Ahlfors. <i>Complex Analysis</i>.</small>
+</details></li>
+
+<li><details>
   <summary style="list-style-type: none;"><b>MATH 238</b> <i>Advanced Complex Variables</i>. Spring 2026. SJSU (A+) </summary>
   <small>Cauchy’s Theorem, Meromorphic Functions, Residue Theorem, Fourier Transforms, Conformal Mappings.</small><br>
   <small>Textbook: Stein and Shakarchi. <i>Complex Analysis</i>.</small>
