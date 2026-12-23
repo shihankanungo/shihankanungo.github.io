@@ -233,6 +233,12 @@ Here are the courses grouped by subject area, along with a short description of 
 </details></li>
 
 <li><details>
+  <summary style="list-style-type: none;"><b>18.725</b> <i>Algebraic Geometry I</i> Fall 2026. MIT (unofficial)</summary>
+  <small>Varieties, morphisms, rational maps, function fields, divisors and linear systems, schemes, sheaves, and morphisms of schemes</small> <br>
+  <small>Textbook: Robin Hartshorne. <i>Algebraic Geometry Chapters 1&mdash;2</i></small>
+</details></li>
+
+<li><details>
   <summary style="list-style-type: none;"><b>Ring Theory and Algebraic Geometry</b> Summer 2026. Euler Circle (self-study)</summary>
   <small>Commutative rings and ideals, affine and projective algebraic geometry, Hilbert's Nullstellensatz, localization and local rings, singularities and normalization, affine schemes and morphisms of schemes.</small> <br>
   <small>Textbook: Simon Rubinstein-Salzedo. <i>Abstract Algebra Chapters 10&mdash;18</i></small>
