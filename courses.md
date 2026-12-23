@@ -245,6 +245,12 @@ Here are the courses grouped by subject area, along with a short description of 
 </details></li>
 
 <li><details>
+  <summary style="list-style-type: none;"><b>18.785</b> <i>Number Theory I</i> Fall 2026. MIT (unofficial)</summary>
+  <small>Dedekind domains, ideals, and ideal class groups, valuations and completions of number fields, ramification, discriminants, and differentials</small> <br>
+  <small>Textbook: Jürgen Neukirch. <i>Algebraic Number Theory Chapters 1&mdash;2.</i></small>
+</details></li>
+
+<li><details>
   <summary style="list-style-type: none;"><b>(Advanced) Number Theory</b> Fall 2023. Euler Circle</summary>
   <small>Reciprocity theorems, quadratic forms, elliptic curves, modular curves.</small> <br>
   <small>Textbook: David Cox. <i>Primes of the form x<sup>2</sup>+ny<sup>2</sup></i>, and <br>
