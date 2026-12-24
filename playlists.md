@@ -174,6 +174,13 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>Voicemails for Isabelle</b> <small> Netflix (released June 19, 2026)</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0ReX0PAi47YVUZkpTAMlqn?utm_source=generator&si=2ff118a655de4625" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1wVq6Z1sgLNUzrRClePSid?utm_source=generator&si=0170ac1fcab74980" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+<details>
   <summary style="list-style: none;"><b>Wild Horse Nine</b></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7mMxqvxGnWesxLzeakeg6v?utm_source=generator&si=33b96dc9aa86419b" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
