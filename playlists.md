@@ -155,6 +155,20 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>Coda</b></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/27M99HdUP3Pn6tGgqOp8bE?utm_source=generator&si=c7b2ecb0e12c4436" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7uefyeXugubPpkSrJoapnt?utm_source=generator&si=6c71ce5ad7f445e0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5mcwy7iCHyGOIbULTqqbrZ?utm_source=generator&si=829eeb0369014649" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3JAOIMsXICiDXEBO9vYU7u?utm_source=generator&si=ed4cff20c80946a6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0rrculSHLKC7SODdmAuEiV?utm_source=generator&si=bb18fb7d999e49f3" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+
+<details>
   <summary style="list-style: none;"><b>The Greatest</b> <small> Amazon MGM Studios for Amazon Prime Video. 2026.</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3oFXNq8zvLZf3StlDfSVUi?utm_source=generator&si=6bb6f4f38d0049b5" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
