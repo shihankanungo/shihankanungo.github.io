@@ -11,14 +11,14 @@ Check out these playlists (in progress), with one song each from my favorite alb
 # Single Artist Compilations
 
 <details>
-  <summary style="list-style: none;"><b>Allo Darlin'</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Allo Darlin'</b> <small>Melodic, jangly indie pop (2008– ) </small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3UUpFRmoNEIfSDC91C564F?utm_source=generator&si=73407e713052484c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7ryEq1lXiYV9Wksooj8dhm?utm_source=generator&si=a05d9ac72e234a98" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Courtney Barnett</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Courtney Barnett</b> <small>Wry, guitar-driven indie rock (b. 1987)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0OuX6f5DtJvdJ5mlNUvvcH?utm_source=generator&si=189452d6d8df406a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6qFUCTI4eSWNrTgx4nNNmX?utm_source=generator&si=1304bbc81f654e88" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -34,45 +34,45 @@ Check out these playlists (in progress), with one song each from my favorite alb
 
 
 <details>
-  <summary style="list-style: none;"><b>Beabadoobee</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Beabadoobee</b> <small>Melodic, nostalgic indie rock (b. 2000)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6qLSKwaUxwcFVMHj4avrfk?utm_source=generator&si=21ecc2851d3947e4" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1fdqHG69lS6oFRfCptGlXk?utm_source=generator&si=4c03eba43e60420b" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Hüsker Dü</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Hüsker Dü</b> <small>Melodic, explosive punk rock (1979–1987)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2QzoxYCFghH4tlcnvkLnXh?utm_source=generator&si=f854c65333ab461e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Japanese Breakfast</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Japanese Breakfast</b> <small>Dreamy, eclectic indie pop (2013– )</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1wwNuVqNQYlbxuyHjn9PpG?utm_source=generator&si=d0d93044a7464a4b" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Carly Rae Jepsen</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Carly Rae Jepsen</b> <small>Euphoric, synth-driven dance pop (b. 1985)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7EqhYZFzp8MqNPMfzoUW7R?utm_source=generator&si=0f9b2cdd77c04f92" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1eppvZw4sdKjBzhS82rvvr?utm_source=generator&si=86948e0fc6bf4491" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>The Mountain Goats</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>The Mountain Goats</b> <small>Literate, narrative-driven indie folk (1991– )</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1jKnKFNQ9l3K3o0iz1xnlw?utm_source=generator&si=793ee279459c403e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1iRqwjVIZTZ6q9bdrKtZ8J?utm_source=generator&si=edfd91dfbd794fef" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Jessie Murph</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Jessie Murph</b> <small>Raw, emotionally charged country-pop (b. 2004)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6Q5MsMq9yW3zmRTN1kzCTH?utm_source=generator&si=fba74ddaf8ee40a1" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
     <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4tmZ5uzFWdIhZRchqKq06n?utm_source=generator&si=bc50b6cfa2ba43e8" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Maisie Peters</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Maisie Peters</b> <small>Witty, confessional singer-songwriter pop (b. 2000)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/34TNo8ohJmXD2ObJNkdCgc?utm_source=generator&si=2868ef8f541a413a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
     <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1HYyjJJFXTGHIbwnGhBWe7?utm_source=generator&si=c2823fb61459466d" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -85,7 +85,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Lou Reed</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Lou Reed</b> <small>Gritty, literate art rock (b. 1942, d. 2013)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/59NRvAGP11meN02Ff7FKOK?utm_source=generator&si=2979874bb7dc4f92" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4zzEVprnqgXTuSkd4ms5Ey?utm_source=generator&si=0872612d7f6d4e1e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -96,7 +96,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Sleater-Kinney</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Sleater-Kinney</b> <small>Fierce, angular feminist punk rock (1994– )</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5W5Xk6Eem5oS5pjYioacFE?utm_source=generator&si=160582fcae3c4162" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/27Rq1O5ckIZEpxF8BigOM6?utm_source=generator&si=14b6bb9293ad4d61" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -105,7 +105,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Remi Wolf</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Remi Wolf</b> <small>Quirky, exuberant funk-pop (b. 1996)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7mJ1A9fLsIC0xhG1xWjyBI?utm_source=generator&si=bf353b47a8144152" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
