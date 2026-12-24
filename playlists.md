@@ -72,6 +72,19 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>Maisie Peters</b> <small> click for playlists</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/34TNo8ohJmXD2ObJNkdCgc?utm_source=generator&si=2868ef8f541a413a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1HYyjJJFXTGHIbwnGhBWe7?utm_source=generator&si=c2823fb61459466d" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/61mjI2mREbUbVeA2RopjWT?utm_source=generator&si=98822e227c704b39" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/77bYBgiN6SM8yqpbTBIIjO?utm_source=generator&si=f3f99ba1a6f24840" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7iF6U98nNHs8JOEo6hu8YI?utm_source=generator&si=90cb8a6c26664d44" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+<details>
   <summary style="list-style: none;"><b>Lou Reed</b> <small> click for playlists</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/59NRvAGP11meN02Ff7FKOK?utm_source=generator&si=2979874bb7dc4f92" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
