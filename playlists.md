@@ -41,7 +41,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Hüsker Du</b> <small> click for playlists</small></summary>
+  <summary style="list-style: none;"><b>Hüsker Dü</b> <small> click for playlists</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2QzoxYCFghH4tlcnvkLnXh?utm_source=generator&si=f854c65333ab461e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
