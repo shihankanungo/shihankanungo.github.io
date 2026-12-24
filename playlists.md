@@ -150,7 +150,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 # Soundtracks
 
 <details>
-  <summary style="list-style: none;"><b>Carolina Caroline</b></summary>
+  <summary style="list-style: none;"><b>Carolina Caroline</b> <small>Dir. Adam Carter Rehmeier. 2026.</small> </summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/27M99HdUP3Pn6tGgqOp8bE?utm_source=generator&si=c7b2ecb0e12c4436" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
@@ -179,7 +179,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>The Summer I Turned Pretty</b></summary>
+  <summary style="list-style: none;"><b>The Summer I Turned Pretty</b> <small>Amazon MGM Studios for Amazon Prime Video. 2022--2025.</small> </summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0bAlJXboXf2EVMrcrzr0nv?utm_source=generator&si=aa4b9ace3df141c6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4SGUNgtrKyH3i1uXuiT36y?utm_source=generator&si=5730f12dc5df4880" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -195,6 +195,6 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Wild Horse Nine</b></summary>
+  <summary style="list-style: none;"><b>Wild Horse Nine</b> <small>Dir. Martin McDonagh. 2026.</small> </summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7mMxqvxGnWesxLzeakeg6v?utm_source=generator&si=33b96dc9aa86419b" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
