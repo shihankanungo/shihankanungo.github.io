@@ -160,6 +160,11 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>Rectify</b> <small> Sundance TV. 2013-2016.</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/18xXPwLZyijtJIO9mNL9J6?utm_source=generator&si=15f9d441a4414acb" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+<details>
   <summary style="list-style: none;"><b>The Summer I Turned Pretty</b></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0bAlJXboXf2EVMrcrzr0nv?utm_source=generator&si=aa4b9ace3df141c6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
