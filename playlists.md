@@ -114,6 +114,13 @@ Check out these playlists (in progress), with one song each from my favorite alb
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7mJ1A9fLsIC0xhG1xWjyBI?utm_source=generator&si=bf353b47a8144152" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
+<details>
+  <summary style="list-style: none;"><b>Wussy</b> <small>– Wry, muscular Midwestern indie rock (2001– )</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0UQomDmuPzajTQnAeWcyTS?utm_source=generator&si=cfb36b2516d44d9e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4P4FwA5J4iFUqvGd5COKLI?utm_source=generator&si=3c29a5b7abfe44c4" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
 
 # Genre playlists
 ### Women of Indie Folk
