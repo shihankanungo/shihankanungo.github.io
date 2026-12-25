@@ -168,7 +168,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>Coda</b> (the 2019 movie, also known as <i>Life with Music</i>) </summary>
+  <summary style="list-style: none;"><b>Coda</b> <small>Dir. Claude Lalonde; also known as <i>Life with Music</i>. 2019.</small> </summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6EwvklMZGos4ZdZmOmuXSo?utm_source=generator&si=f93a894a4eb544b1" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7uefyeXugubPpkSrJoapnt?utm_source=generator&si=6c71ce5ad7f445e0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
