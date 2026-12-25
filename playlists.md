@@ -41,6 +41,11 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>Camera Obscura</b> <small>– Breezy, bittersweet Scottish twee pop (1996– )</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/06Ry8l5NobNldRbXwqHpw0?utm_source=generator&si=cb2ec8d4715541c6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+<details>
   <summary style="list-style: none;"><b>Hüsker Dü</b> <small>– Melodic, explosive hardcore punk (1979–1987)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2QzoxYCFghH4tlcnvkLnXh?utm_source=generator&si=f854c65333ab461e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
