@@ -41,6 +41,13 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>The Beths</b> <small>– Jangling, melodic, exuberant, witty guitar-driven power-pop (2014– )</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/136yfeCRbVtyuQK3Lwh6SX?utm_source=generator&si=9b1780752427446c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+
+
+<details>
   <summary style="list-style: none;"><b>Camera Obscura</b> <small>– Breezy, bittersweet Scottish twee pop (1996– )</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/06Ry8l5NobNldRbXwqHpw0?utm_source=generator&si=cb2ec8d4715541c6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
