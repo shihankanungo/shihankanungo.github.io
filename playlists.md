@@ -131,6 +131,8 @@ Check out these playlists (in progress), with one song each from my favorite alb
   <summary style="list-style: none;"><b>S Tier</b> <small> (6 playlists)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1QmuCqnVYVdkR1FKCipfud?utm_source=generator&si=4894a51e58084604" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4ruxReqsz9eZFSL9RSeHhI?utm_source=generator&si=6b7a8a23d67647cc" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6mQJNEPYRAclo9TCtjO9vH?utm_source=generator&si=16ff9672a6ec4c88" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/17oNlNp2ySI04F6EdltQ6V?utm_source=generator&si=03aac08ace664083" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
