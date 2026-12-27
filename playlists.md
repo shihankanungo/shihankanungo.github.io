@@ -110,6 +110,11 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>The Sundays</b> <small>– Crystalline vocals meet chiming guitars (1988--1997)</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7mJ1A9fLsIC0xhG1xWjyBI?utm_source=generator&si=bf353b47a8144152" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+<details>
   <summary style="list-style: none;"><b>Remi Wolf</b> <small>– Playful, exuberant funk-pop (b. 1996)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7mJ1A9fLsIC0xhG1xWjyBI?utm_source=generator&si=bf353b47a8144152" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
