@@ -110,7 +110,7 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
-  <summary style="list-style: none;"><b>The Sundays</b> <small>– Crystalline vocals meet chiming guitars (1988–1997)</small></summary>
+  <summary style="list-style: none;"><b>The Sundays</b> <small>– Dreamy, jangling, wistful, melodic guitar pop. (1988–1997)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7kAfL9CGikjZdwbf7aq4VA?utm_source=generator&si=cd7926531b8b4776" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
