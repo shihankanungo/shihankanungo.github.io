@@ -45,8 +45,6 @@ Check out these playlists (in progress), with one song each from my favorite alb
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/136yfeCRbVtyuQK3Lwh6SX?utm_source=generator&si=9b1780752427446c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
-
-
 <details>
   <summary style="list-style: none;"><b>Camera Obscura</b> <small>– Breezy, bittersweet Scottish twee pop (1996– )</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/06Ry8l5NobNldRbXwqHpw0?utm_source=generator&si=cb2ec8d4715541c6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -98,6 +96,14 @@ Check out these playlists (in progress), with one song each from my favorite alb
 
 <details>
   <summary style="list-style: none;"><b>Lou Reed</b> <small>– Gritty, literate art rock (b. 1942, d. 2013)</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2aSnPJR0zJI7QUQ9nEWYT3?utm_source=generator&si=55f719506fb54d1f" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1eBirXcTt4EbJEXlRshfPw?utm_source=generator&si=b265367d9bd04aae" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2CRNy3OqKQ2zO98aZZBiSV?utm_source=generator&si=84b31543aa4d4c30" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5vYyDDAISHLd6v6R9e0V0Y?utm_source=generator&si=e12cec872e48492b" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/59NRvAGP11meN02Ff7FKOK?utm_source=generator&si=2979874bb7dc4f92" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4zzEVprnqgXTuSkd4ms5Ey?utm_source=generator&si=0872612d7f6d4e1e" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -105,6 +111,8 @@ Check out these playlists (in progress), with one song each from my favorite alb
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0TTM9XtAjqR3O3m4cUrQpT?utm_source=generator&si=b07defe864b94a80" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0xM78h8oK5qHF9AfhkPOmI?utm_source=generator&si=5de3165fae6b4808" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0CL0xicAhce9cpgJQ3s0Xd?utm_source=generator&si=db1cef7791644fa3" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
