@@ -18,6 +18,12 @@ Check out these playlists (in progress), with one song each from my favorite alb
 </details>
 
 <details>
+  <summary style="list-style: none;"><b>Gabrielle Aplin</b> <small>– Luminous folk-pop with candid bite. (b. 1992) </small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/54gLKJ3z8LEoJa3m98Lbdz?utm_source=generator&si=19ab2e364d94438c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</details>
+
+
+<details>
   <summary style="list-style: none;"><b>Courtney Barnett</b> <small>– Wry witty guitar indie rock (b. 1987)</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0OuX6f5DtJvdJ5mlNUvvcH?utm_source=generator&si=189452d6d8df406a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
