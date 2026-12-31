@@ -49,6 +49,12 @@ Check out these playlists (in progress), with one song each from my favorite alb
 <details>
   <summary style="list-style: none;"><b>The Beths</b> <small>– Jangling, melodic, exuberant, witty guitar-driven power-pop (2014– )</small></summary>
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/136yfeCRbVtyuQK3Lwh6SX?utm_source=generator&si=9b1780752427446c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3pXZuhZGj64dwJ7g4JkSJV?utm_source=generator&si=5beffc57f6d64857" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6UauXbTHWlGjARcNapb6SV?utm_source=generator&si=c51a993413844dd0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3iCgC25fSx9RDDjZKEjcqM?utm_source=generator&si=62d1636032044ff2" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </details>
 
 <details>
