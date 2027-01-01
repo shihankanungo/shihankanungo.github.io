@@ -153,9 +153,9 @@ Meanwhile, here's my top 30 artists on Spotify for the 8 months between Apr 5--D
 
 <p align="center"><img src="/images/lastfm-272-1231.png" width="700" /></p>
 
-... and here's my top 20 artists on Spotify for the 7 day period, Aug 15--22.
+... and here's my top 30 artists on Spotify for the 1 month period, Nov 30--Dec 31.
 
-<p align="center"><img src="/images/lastfm-7-0822.png" width="700" /></p>
+<p align="center"><img src="/images/lastfm-30-1231.png" width="700" /></p>
 
 ## Travel
 
