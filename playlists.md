@@ -161,6 +161,8 @@ Check out these playlists (in progress), with one song each from my favorite alb
 ### Indie Guitar
 <details>
   <summary style="list-style: none;"><b>S Tier</b> <small> (6 playlists)</small></summary>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/19gIrFzJOZZQgtj7wbU7FU?utm_source=generator&si=fe3158bf7cb845e5" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1QmuCqnVYVdkR1FKCipfud?utm_source=generator&si=4894a51e58084604" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4ruxReqsz9eZFSL9RSeHhI?utm_source=generator&si=6b7a8a23d67647cc" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
