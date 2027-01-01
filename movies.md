@@ -10,7 +10,7 @@ title: Movies &amp;c.
 ![ch-movies](images/ch5a.png)
 
 <br>
-I love watching movies, both in theaters (marked by 🎥 below), as well as at home &mdash; on Netflix, Prime Video, or on DVD. Yes, I still use DVDs. No, I will not be taking questions at this time.
+I love watching movies, both in theaters (marked by 🎥 below), as well as at home &mdash; on Netflix, Prime Video, or on DVD. Yes, I still use DVDs. No, I will not be taking questions at this time. <br>
 
 See [here](https://shihankanungo.github.io/wrapped-2026#movies) for the movies I watched in 2026.
 
