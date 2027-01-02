@@ -8,10 +8,10 @@ title: Reading &amp;c.
 ![ch-reading](images/ch1.png)
 
 <br>
-Haven't read any books in 2027 (so far!) See [here](https://shihankanungo.github.io/wrapped-2026#books) for what I read last year. <br>
+These are the 1 books I have read in 2027 (so far!) See [here](https://shihankanungo.github.io/wrapped-2026#books) for what I read last year. <br>
 
 ### Fiction
-- *This id not Real* by I.M.Liar. 
+- *Heaven Official's Blessing: Tian Guan Ci Fu* vol. 1 by Mo Xiang Tong Xiu
 
 
 
